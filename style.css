@@ -1,0 +1,122 @@
+:root {
+  --bg-1: #040613;
+  --bg-2: #0f1a36;
+  --neon: #59f1ff;
+  --warn: #ff4f8b;
+  --gold: #ffd166;
+  --text: #e6f3ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 20% 15%, rgba(89, 241, 255, 0.18), transparent 40%),
+    radial-gradient(circle at 85% 70%, rgba(255, 79, 139, 0.2), transparent 35%),
+    linear-gradient(150deg, var(--bg-1), var(--bg-2));
+}
+
+.app {
+  width: min(94vw, 500px);
+}
+
+.hud {
+  margin-bottom: 10px;
+}
+
+.hud h1 {
+  margin: 0 0 8px;
+  font-size: clamp(22px, 4vw, 30px);
+  letter-spacing: 2px;
+  color: var(--neon);
+  text-shadow: 0 0 12px rgba(89, 241, 255, 0.6);
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+.stats b {
+  color: var(--gold);
+}
+
+.game-wrap {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(89, 241, 255, 0.28);
+  box-shadow:
+    0 0 0 1px rgba(89, 241, 255, 0.1) inset,
+    0 22px 50px rgba(0, 0, 0, 0.5);
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: linear-gradient(#09112a, #040613 65%);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: rgba(1, 4, 12, 0.75);
+  backdrop-filter: blur(3px);
+  padding: 28px;
+}
+
+.overlay.show {
+  display: flex;
+}
+
+.overlay h2 {
+  margin: 0 0 12px;
+  font-size: 34px;
+  color: var(--warn);
+}
+
+.overlay p {
+  margin: 0 0 18px;
+  line-height: 1.6;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(120deg, var(--neon), #7dcbff);
+  color: #001322;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 10px 22px;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
+
+.tips {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: #c3d2e2;
+}

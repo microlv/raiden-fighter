@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raiden Fighter</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hud">
+        <h1>RAIDEN FIGHTER</h1>
+        <div class="stats">
+          <span>分数: <b id="score">0</b></span>
+          <span>生命: <b id="lives">3</b></span>
+          <span>等级: <b id="level">1</b></span>
+        </div>
+      </header>
+
+      <section class="game-wrap">
+        <canvas id="game" width="420" height="720" aria-label="Raiden Fighter 游戏画布"></canvas>
+
+        <div id="overlay" class="overlay show">
+          <h2 id="overlay-title">准备起飞</h2>
+          <p id="overlay-desc">WASD / 方向键移动，J/K/空格发射，躲子弹，打爆敌机！</p>
+          <button id="start-btn">开始游戏</button>
+        </div>
+      </section>
+
+      <footer class="tips">
+        <span>PC: 方向键 + 空格</span>
+        <span>手机: 拖动战机即可移动，自动射击</span>
+      </footer>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
